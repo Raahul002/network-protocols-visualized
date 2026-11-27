@@ -1,0 +1,30 @@
+{
+  "name": "network-protocols-visualized",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Animated, clickable lessons on TCP vs UDP, DNS, TLS, HTTP/2 & HTTP/3 and WebSockets",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "start": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "present": "vite --host"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@fontsource/ibm-plex-sans": "^5.1.0",
+    "@fontsource/ibm-plex-sans-condensed": "^5.1.0",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
